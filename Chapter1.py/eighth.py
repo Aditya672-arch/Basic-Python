@@ -1,7 +1,7 @@
 print("Write a program to count the number of vowels in a string")
 
 text = input("Enter a srting")
-vowels = 'AEIOUaeiou'
+vowels = 'AEIOU aeiou'
 count = 0
 for ch in text:
     if ch in vowels:
